@@ -32,3 +32,6 @@ config.bat
 *.orc
 init
 debug_api.json
+
+# Environment variables & secrets (added by GitHub Guardian)
+.env.*
